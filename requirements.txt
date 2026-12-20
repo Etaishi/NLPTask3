@@ -1,0 +1,10 @@
+# Python 3.11+ (tested with Python 3.11.8 and Ollama 0.40.23)
+requests>=2.31
+transformers>=4.43          # tokenizer only (no PyTorch needed)
+tokenizers>=0.19
+rouge-score>=0.1.2
+pandas>=2.0
+matplotlib>=3.8
+beautifulsoup4>=4.12
+lxml>=5.0
+ipykernel>=6.0
